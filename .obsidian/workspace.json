@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Study/Databricks Data Engineer Associate - 4 Week Plan.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Databricks Data Engineer Associate - 4 Week Plan"
             }
           }
         ]
@@ -101,7 +101,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 365.40234375,
+    "collapsed": true
   },
   "right": {
     "id": "fb01af7f57c1952c",
@@ -117,7 +118,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "Study/Databricks Data Engineer Associate - 4 Week Plan.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -206,7 +207,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -221,8 +223,17 @@
   },
   "active": "8464629285995f59",
   "lastOpenFiles": [
+    "Study/Lakehouse Architecture.md",
+    "Pasted image 20261206130802.png",
+    "Pasted image 20261206125657.png",
     "Study/Databricks Data Engineer Associate - 4 Week Plan.md",
-    "README.md",
-    "Progress/Study Coach.md"
+    "Study/DataBricks High-level Architecture.md",
+    "Databricks Certified Data Engineer Associate – 4-Week Study Plan.md",
+    "Progress/Study Coach.md",
+    "Databricks Data Engineering Associate - 4 Week Plan.md",
+    "Pasted image 20261205113627.png",
+    "Pasted image 20261205113502.png",
+    "Pasted image 20261205112713.png",
+    "README.md"
   ]
 }
